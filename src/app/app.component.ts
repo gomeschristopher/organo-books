@@ -3,7 +3,7 @@ import { Component } from '@angular/core';
 
 import { HeaderComponent } from "./components/header/header.component";
 import { FooterComponent } from "./components/footer/footer.component";
-import { BookComponent } from "./components/book/book.component";
+import { BookListComponent } from "./components/book-list/book-list.component";
 
 @Component({
   selector: 'app-root',
@@ -11,7 +11,7 @@ import { BookComponent } from "./components/book/book.component";
     //RouterOutlet,
     HeaderComponent,
     FooterComponent,
-    BookComponent
+    BookListComponent,
 ],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss'

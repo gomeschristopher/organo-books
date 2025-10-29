@@ -1,0 +1,18 @@
+.emphasis-line--big {
+  width: 64px;
+  border-bottom: 4px solid var(--color-primary);
+}
+
+.text-title {
+  font-family: var(--font-prata);
+  font-size: 40px;
+  font-weight: var(--font-weight-normal);
+  line-height: 72px;
+  text-align: center;
+  color: var(--color-primary);
+}
+
+.emphasis-line {
+  display: block;
+  margin: 0 auto;
+}
